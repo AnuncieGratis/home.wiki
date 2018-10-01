@@ -18,7 +18,7 @@ Welcome to the home wiki!
 * https://drive.google.com/drive/folders/1mEqAj0nsX39hBNKhmgF-yM7twTvjG1D8?usp=sharing
 * https://anunciegratis.carbonmade.com/
 * https://www.evernote.com/pub/anunciegratisbr/atualizacoes
-* https://www.flickr.com/photos/144221131@N08/
+* https://www.flickr.com/photos/156935503@N08/
 * https://github.com/AnuncieGratis/home/wiki
 * https://www.instapaper.com/p/anunciegratis
 * https://medium.com/@anunciegratis/
